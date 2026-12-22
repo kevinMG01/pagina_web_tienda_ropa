@@ -1,11 +1,57 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-</head>
-<body>
-    <h1> hola programadores</h1>
-</body>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <head>
+      <nav>
+        <div class="logo">Premium Homes</div>
+        <ul class="nav_links">
+          <li><a href="#">inicio</a></li>
+          <li><a href="#propiedades">propiedades</a></li>
+          <li><a href="#contacto">contacto</a></li>
+        </ul>
+      </nav>
+    </head>
+    <main>
+      <section id="hero">
+        <h1>encuentra tu ogar ideal</h1>
+        <p>las mejores propiedades en las mejores ubicasiones</p> <!--parafo -->
+        <button class="cta-button">Ver propiedades</button>
+        
+      </section>
+      <section id="propiedades">
+        <h2>Propiedades destacadas</h2>
+        <div class="propiedades-grid">
+          <div class="propiedades-card">
+            <img src="https://planner5d.com/blog/content/images/2025/05/construir.casa.moderna.jpg" alt="casa moderna con pisina">
+            <h3>Villa moderna</h3>
+            <p class="precio">$350.000</p>
+            <p class="descripcion">hermosa villa con pisina y jardin</p>
+            <button>ver detalles</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacto">
+        <h2>contacto</h2>
+        <form>
+          <input type="text" placeholder="Nombre" required>
+          <input type="email" placeholder="Email" required>
+          <textarea placeholder="Mensaje" required></textarea>
+          <button type="submit">Enviar</button>
+       
+        </form>
+      </section>
+
+    </main>
+    <footer>
+      <p>&copy; Premiun homes. Todos los derechos reservados</p>
+    </footer>
+
+  </body>
 </html>
